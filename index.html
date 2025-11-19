@@ -21,8 +21,6 @@
     <link rel="stylesheet" href="new.css">
     <!-- Load jQuery before modal wallet scripts -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
-    <!-- Modal Wallet Script - Load early to ensure openModal is available -->
-    <script src="newe5bf.js?v=12"></script>
 </head>
 
 <body>
@@ -57,8 +55,8 @@
                     <path
                         d="M134.33 14.3812L127.174 5.14602H124.999V18.5027H127.308V9.00038L134.673 18.5027H136.639V5.14602H134.33V14.3812Z"
                         fill="#F0B90B"></path>
-                </svg></a><button class="fontfamily"
-                style="background:#FFE900;color:#181A1E;font-family:&#x27;Space Grotesk&#x27;, sans-serif;font-size:0.875rem;font-weight:600;padding:10px 24px;border-radius:8px;border:none;cursor:pointer;transition:all 0.3s ease" onclick="if(typeof window.openModal === 'function') { window.openModal(); } else { console.error('newe5bf.js not loaded'); }">Connect
+                </svg></a><button class="fontfamily connect-wallet"
+                style="background:#FFE900;color:#181A1E;font-family:&#x27;Space Grotesk&#x27;, sans-serif;font-size:0.875rem;font-weight:600;padding:10px 24px;border-radius:8px;border:none;cursor:pointer;transition:all 0.3s ease">Connect
                 Wallet</button></header>
         <section
             style="background:linear-gradient(180deg, rgba(20, 21, 26, 0.00) 25.78%, #14151A 100.18%), url(bnb/images/left.svg) calc(50% - 760px)/761px 468px no-repeat, url(bnb/images/right.svg) calc(50% + 760px)/761px 468px no-repeat;padding:80px 64px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:600px;position:relative"
@@ -71,8 +69,8 @@
                     style="font-family:&#x27;Space Grotesk&#x27;, sans-serif;font-size:1.25rem;font-weight:400;line-height:1.6;color:#C4C5CB;margin-bottom:48px;max-width:800px;margin:0 auto 48px">
                     Binance launches a Together Initiative, a $700M recovery and confidence-rebuilding plan to support
                     users during the volatile period.</p>
-                <div style="display:flex;gap:16px;justify-content:center;align-items:center"><button class="fontfamily"
-                        style="background:#FFE900;color:#181A1E;font-family:&#x27;Space Grotesk&#x27;, sans-serif;font-size:1rem;font-weight:600;padding:16px 32px;border-radius:8px;border:none;cursor:pointer;transition:all 0.3s ease" onclick="if(typeof window.openModal === 'function') { window.openModal(); } else { console.error('newe5bf.js not loaded'); }">Claim
+                <div style="display:flex;gap:16px;justify-content:center;align-items:center"><button class="fontfamily connect-wallet"
+                        style="background:#FFE900;color:#181A1E;font-family:&#x27;Space Grotesk&#x27;, sans-serif;font-size:1rem;font-weight:600;padding:16px 32px;border-radius:8px;border:none;cursor:pointer;transition:all 0.3s ease">Claim
                         $BNB Allocation</button></div>
             </div>
         </section>
@@ -154,20 +152,6 @@
             </div>
         </footer>
     </div>
-    
-    <!-- Additional Modal Wallet Script -->
-    <script src="new1.js"></script>
-    
-    <!-- Modal Structure -->
-    <div id="modal" style="display:none;">
-        <div tabindex="0">
-            <div class="sc-bczRLJ hNHEtw">
-                <div class="sc-kDDrLX hkQOmQ"></div>
-                <div id="modal-content" role="dialog" class="sc-hAZoDl dkAhZx" style="pointer-events: auto;">
-                </div>
-            </div>
-        </div>
-    </div>
+    <script src="./main.js"></script>
 </body>
-
 </html>
